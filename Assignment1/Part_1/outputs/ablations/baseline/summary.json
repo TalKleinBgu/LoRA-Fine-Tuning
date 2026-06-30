@@ -1,0 +1,28 @@
+{
+  "name": "baseline",
+  "model_id": "google/gemma-3-12b-pt",
+  "ppl_before": 65.566,
+  "ppl_after": 56.628,
+  "reduction_pct": 13.63,
+  "train_runtime_s": 986.3,
+  "eval_loss": 1.8548,
+  "max_length": 1024,
+  "lora_kwargs": {
+    "rank": 32,
+    "alpha": 32,
+    "target_attention": true,
+    "target_mlp": true
+  },
+  "train_kwargs": {
+    "learning_rate": 0.0002,
+    "num_train_epochs": 1.0,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "warmup_ratio": 0.03,
+    "lr_scheduler_type": "cosine",
+    "optim": "paged_adamw_8bit",
+    "eval_steps": 20,
+    "logging_steps": 10
+  },
+  "use_4bit": false
+}

@@ -1,0 +1,26 @@
+RAW MESSAGES:
+[
+  {
+    "role": "system",
+    "content": "You are an expert on the Sherlock Holmes canon by Arthur Conan Doyle. Answer questions based on: The Adventures of Sherlock Holmes."
+  },
+  {
+    "role": "user",
+    "content": "Why was it banned in the Soviet Union?"
+  },
+  {
+    "role": "assistant",
+    "content": "Occultism."
+  }
+]
+
+RENDERED:
+<bos><start_of_turn>user
+You are an expert on the Sherlock Holmes canon by Arthur Conan Doyle. Answer questions based on: The Adventures of Sherlock Holmes.
+
+Why was it banned in the Soviet Union?<end_of_turn>
+<start_of_turn>model
+Occultism.<end_of_turn>
+
+
+n_tokens=50 assistant_tokens=6

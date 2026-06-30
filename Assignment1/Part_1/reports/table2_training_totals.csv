@@ -1,0 +1,5 @@
+Model,Full FT (GB),LoRA bf16 (GB),QLoRA 4-bit (GB),LoRA trainable params,Full→LoRA saving,Full→QLoRA saving
+Llama-3.2-1B,20.7,3.0,1.0,24.1M,6.9×,20.9×
+Llama-3.2-3B,55.0,7.7,2.4,52.3M,7.2×,22.7×
+Llama-3.1-8B,126.8,17.2,5.1,90.2M,7.4×,25.0×
+Llama-2-13B,196.2,26.3,7.7,125.2M,7.5×,25.6×

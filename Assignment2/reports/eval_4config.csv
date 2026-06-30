@@ -1,0 +1,5 @@
+config,accuracy,f1,n_closed,n_empty
+Base (zero-shot) — lower bound,0.0093,0.0302,108,0
+Base (3-shot) — prompting vs SFT,0.0,0.0247,108,0
+Part2 SFT (zero-shot) — did SFT help?,0.2593,0.2877,108,0
+Proposed: SFT + open-book RAG + terse,0.6111,0.7126,108,0

@@ -1,0 +1,154 @@
+{
+  "part1_zeroshot": {
+    "n": 108,
+    "shots": 0,
+    "accuracy": 0.009259259259259259,
+    "f1": 0.030204541758915286,
+    "n_closed": 108,
+    "f1_open": 0.0,
+    "n_open": 0,
+    "accuracy_all": 0.009259259259259259,
+    "f1_all": 0.030204541758915286,
+    "n_empty": 0,
+    "by_category": {
+      "answerable": {
+        "n": 6,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.023809523809523808
+      },
+      "factual_recall": {
+        "n": 39,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.029304029304029304
+      },
+      "specific_detail": {
+        "n": 40,
+        "closed": true,
+        "accuracy": 0.025,
+        "f1": 0.04940940560621411
+      },
+      "unanswerable": {
+        "n": 23,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "part1_3shot": {
+    "n": 108,
+    "shots": 3,
+    "accuracy": 0.0,
+    "f1": 0.02471471368924696,
+    "n_closed": 108,
+    "f1_open": 0.0,
+    "n_open": 0,
+    "accuracy_all": 0.0,
+    "f1_all": 0.02471471368924696,
+    "n_empty": 0,
+    "by_category": {
+      "answerable": {
+        "n": 6,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.013354700854700854
+      },
+      "factual_recall": {
+        "n": 39,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.020002253775073246
+      },
+      "specific_detail": {
+        "n": 40,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.045224324402065266
+      },
+      "unanswerable": {
+        "n": 23,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "part2_zeroshot": {
+    "n": 108,
+    "shots": 0,
+    "accuracy": 0.25925925925925924,
+    "f1": 0.28765691461769893,
+    "n_closed": 108,
+    "f1_open": 0.0,
+    "n_open": 0,
+    "accuracy_all": 0.25925925925925924,
+    "f1_all": 0.28765691461769893,
+    "n_empty": 0,
+    "by_category": {
+      "answerable": {
+        "n": 6,
+        "closed": true,
+        "accuracy": 0.0,
+        "f1": 0.009803921568627449
+      },
+      "factual_recall": {
+        "n": 39,
+        "closed": true,
+        "accuracy": 0.20512820512820512,
+        "f1": 0.2643108525461466
+      },
+      "specific_detail": {
+        "n": 40,
+        "closed": true,
+        "accuracy": 0.125,
+        "f1": 0.14250000000000002
+      },
+      "unanswerable": {
+        "n": 23,
+        "closed": true,
+        "accuracy": 0.6521739130434783,
+        "f1": 0.6521739130434783
+      }
+    }
+  },
+  "proposed": {
+    "n": 108,
+    "shots": 3,
+    "accuracy": 0.6111111111111112,
+    "f1": 0.7125689276833067,
+    "n_closed": 108,
+    "f1_open": 0.0,
+    "n_open": 0,
+    "accuracy_all": 0.6111111111111112,
+    "f1_all": 0.7125689276833067,
+    "n_empty": 0,
+    "by_category": {
+      "answerable": {
+        "n": 6,
+        "closed": true,
+        "accuracy": 0.16666666666666666,
+        "f1": 0.5221260221260221
+      },
+      "factual_recall": {
+        "n": 39,
+        "closed": true,
+        "accuracy": 0.7435897435897436,
+        "f1": 0.826943426943427
+      },
+      "specific_detail": {
+        "n": 40,
+        "closed": true,
+        "accuracy": 0.5,
+        "f1": 0.6393473601561838
+      },
+      "unanswerable": {
+        "n": 23,
+        "closed": true,
+        "accuracy": 0.6956521739130435,
+        "f1": 0.6956521739130435
+      }
+    }
+  }
+}

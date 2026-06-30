@@ -1,0 +1,29 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ===== Experiment tracking =====
+wandb/
+
+# ===== Large / regenerable data artifacts =====
+# HuggingFace on-disk datasets & caches (regenerable from raw + notebooks)
+*.arrow
+*.pkl
+*/data/processed/sherlock_chunks/
+
+# ===== Packaging / OS =====
+*.zip
+.DS_Store
+Thumbs.db
+
+# ===== Model weights / checkpoints (too large for git) =====
+Model/
+*.safetensors
+*.bin
+*.pt
+checkpoints/

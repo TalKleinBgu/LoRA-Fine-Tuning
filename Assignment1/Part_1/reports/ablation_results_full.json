@@ -1,0 +1,618 @@
+[
+  {
+    "name": "chunk_fixed_1024",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 55.815,
+    "reduction_pct": 14.87,
+    "train_runtime_s": 814.8,
+    "eval_loss": 1.8052,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "chunk_fixed_2048",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 31.852,
+    "ppl_after": 27.888,
+    "reduction_pct": 12.45,
+    "train_runtime_s": 855.4,
+    "eval_loss": 1.7576,
+    "max_length": 2048,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "chunk_fixed_512",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 149.695,
+    "ppl_after": 103.904,
+    "reduction_pct": 30.59,
+    "train_runtime_s": 852.9,
+    "eval_loss": 1.8919,
+    "max_length": 512,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "epochs_1",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 51.526,
+    "reduction_pct": 21.41,
+    "train_runtime_s": 1036.7,
+    "eval_loss": 1.8556,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "epochs_2",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 53.967,
+    "reduction_pct": 17.69,
+    "train_runtime_s": 1407.9,
+    "eval_loss": 1.8728,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 2.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "epochs_3",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 57.164,
+    "reduction_pct": 12.81,
+    "train_runtime_s": 2123.3,
+    "eval_loss": 1.9416,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 3.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "lr_1e-04",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 55.627,
+    "reduction_pct": 15.16,
+    "train_runtime_s": 1032.2,
+    "eval_loss": 1.8598,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0001,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "lr_2e-04",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 56.026,
+    "reduction_pct": 14.55,
+    "train_runtime_s": 1032.2,
+    "eval_loss": 1.8561,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "lr_5e-04",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 49.458,
+    "reduction_pct": 24.57,
+    "train_runtime_s": 1031.5,
+    "eval_loss": 1.8632,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0005,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "modelsize_12B",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 55.892,
+    "reduction_pct": 14.75,
+    "train_runtime_s": 910.2,
+    "eval_loss": 1.8558,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "modelsize_1B",
+    "model_id": "google/gemma-3-1b-pt",
+    "ppl_before": 28.874,
+    "ppl_after": 23.735,
+    "reduction_pct": 17.8,
+    "train_runtime_s": 332.6,
+    "eval_loss": 2.7045,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "modelsize_4B",
+    "model_id": "google/gemma-3-4b-pt",
+    "ppl_before": 22.957,
+    "ppl_after": 20.525,
+    "reduction_pct": 10.59,
+    "train_runtime_s": 437.8,
+    "eval_loss": 2.2964,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "qlora_4bit",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 55.782,
+    "reduction_pct": 14.92,
+    "train_runtime_s": 1224.8,
+    "eval_loss": 1.9359,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": true
+  },
+  {
+    "name": "rank_r16",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 54.478,
+    "reduction_pct": 16.91,
+    "train_runtime_s": 1026.7,
+    "eval_loss": 1.8573,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 16,
+      "alpha": 16,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "rank_r32",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 55.082,
+    "reduction_pct": 15.99,
+    "train_runtime_s": 1035.1,
+    "eval_loss": 1.8544,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "rank_r8",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 53.824,
+    "reduction_pct": 17.91,
+    "train_runtime_s": 1035.6,
+    "eval_loss": 1.8612,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 8,
+      "alpha": 8,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "sched_constant_nowarmup",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 51.425,
+    "reduction_pct": 21.57,
+    "train_runtime_s": 916.6,
+    "eval_loss": 1.8574,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.0,
+      "lr_scheduler_type": "constant",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "sched_cosine",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 61.097,
+    "reduction_pct": 6.82,
+    "train_runtime_s": 911.2,
+    "eval_loss": 1.8542,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "sched_linear",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 61.713,
+    "reduction_pct": 5.88,
+    "train_runtime_s": 910.5,
+    "eval_loss": 1.8536,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "linear",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "targets_attn_only",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 59.859,
+    "reduction_pct": 8.71,
+    "train_runtime_s": 931.0,
+    "eval_loss": 1.8641,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": false
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "targets_attn_plus_mlp",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 53.557,
+    "reduction_pct": 18.32,
+    "train_runtime_s": 1032.2,
+    "eval_loss": 1.8561,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  },
+  {
+    "name": "baseline",
+    "model_id": "google/gemma-3-12b-pt",
+    "ppl_before": 65.566,
+    "ppl_after": 56.628,
+    "reduction_pct": 13.63,
+    "train_runtime_s": 986.3,
+    "eval_loss": 1.8548,
+    "max_length": 1024,
+    "lora_kwargs": {
+      "rank": 32,
+      "alpha": 32,
+      "target_attention": true,
+      "target_mlp": true
+    },
+    "train_kwargs": {
+      "learning_rate": 0.0002,
+      "num_train_epochs": 1.0,
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 8,
+      "warmup_ratio": 0.03,
+      "lr_scheduler_type": "cosine",
+      "optim": "paged_adamw_8bit",
+      "eval_steps": 20,
+      "logging_steps": 10
+    },
+    "use_4bit": false
+  }
+]

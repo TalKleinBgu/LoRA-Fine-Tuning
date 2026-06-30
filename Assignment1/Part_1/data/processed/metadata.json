@@ -1,0 +1,10 @@
+{
+  "model_id": "google/gemma-3-12b-pt",
+  "max_length": 1024,
+  "n_train_chunks": 878,
+  "n_val_chunks": 60,
+  "train_tokens": 856753,
+  "val_tokens": 58181,
+  "val_book": "The Sign of the Four",
+  "seed": 42
+}

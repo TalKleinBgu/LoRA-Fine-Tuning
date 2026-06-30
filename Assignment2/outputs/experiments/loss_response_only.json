@@ -1,0 +1,52 @@
+{
+  "tag": "loss_response_only",
+  "n_train": 695,
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "target_attention": true,
+    "target_mlp": true
+  },
+  "skip_part1": false,
+  "response_only_loss": true,
+  "train_kwargs": {
+    "learning_rate": 0.0002,
+    "num_train_epochs": 3.0,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "warmup_ratio": 0.03,
+    "lr_scheduler_type": "cosine",
+    "optim": "paged_adamw_8bit",
+    "logging_steps": 5
+  },
+  "train_loss": 1.6861099785771863,
+  "accuracy": 0.6203703703703703,
+  "f1": 0.7147968951890521,
+  "n_empty": 0,
+  "by_category": {
+    "answerable": {
+      "n": 6,
+      "closed": true,
+      "accuracy": 0.0,
+      "f1": 0.41455026455026456
+    },
+    "factual_recall": {
+      "n": 39,
+      "closed": true,
+      "accuracy": 0.8205128205128205,
+      "f1": 0.8854700854700852
+    },
+    "specific_detail": {
+      "n": 40,
+      "closed": true,
+      "accuracy": 0.525,
+      "f1": 0.6544357439945676
+    },
+    "unanswerable": {
+      "n": 23,
+      "closed": true,
+      "accuracy": 0.6086956521739131,
+      "f1": 0.6086956521739131
+    }
+  }
+}
